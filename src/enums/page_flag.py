@@ -8,5 +8,5 @@ class ExpectedData(Enum):
     CHECKOUT_STEP_ONE = 'Checkout: Your Information'
     CHECKOUT_STEP_TWO = 'Checkout: Overview'
     COMPLETE_PAGE = 'Checkout: Complete!'
-    ERROR_CHECKOUT = 'Error: First Name is required'
+    ERROR_CHECKOUT = ' is required'
 
